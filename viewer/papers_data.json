@@ -1,10 +1,38 @@
 {
-  "count": 859,
+  "count": 861,
   "crawled_date_min": "2026-04-15",
-  "crawled_date_max": "2026-12-09",
+  "crawled_date_max": "2026-12-11",
   "published_date_min": "2026-01-16",
   "published_date_max": "2026/06/03",
   "papers": [
+    {
+      "arxiv_id": "2612.15379",
+      "title": "FR-FP4: Designing a Fault-Resilient FP4 Quantization for LLMs",
+      "authors": "Swastik Bhattacharya, Dipali Jain, Amisha Srivastava, Shamik Kundu, Sanjay Das, Samit Shahnawaz Miftah, Arnab Raha, Kanad Basu",
+      "affiliations": "University of Texas at Dallas; Coastal Carolina University; Intel Research; Oak Ridge National Laboratory; Rensselaer Polytechnic Institute",
+      "published_date": "2026-12-09",
+      "categories": "cs.LG, cs.AI, cs.AR",
+      "abstract": "The rapid deployment of Large Language Models (LLMs) in safety-critical applications places stringent demands on memory efficiency, energy consumption, and reliability. Low-precision quantization, particularly 4-bit floating-point (FP4) formats, has emerged as an effective approach for reducing memory and computational costs while maintaining high model accuracy. However, the fault resilience of FP4-quantized LLMs remains largely unexplored. Existing mitigation techniques, such as Error-Correcting Codes (ECCs), incur substantial storage and energy overheads that diminish the benefits of FP4 quantization. In this work, we perform systematic bit-flip fault injection experiments on models quantized using different FP4 quantization schemes to characterize their fault sensitivity. Guided by these findings, we propose FR-FP4, a fault-tolerant FP4 quantization format that balances model accuracy, numerical fidelity, and fault resilience. Our results demonstrate that FR-FP4 effectively mitigates the impact of hardware faults without compromising the efficiency gains of low-precision quantization. Under faults affecting 3% of scale values, models quantized using FR-FP4 achieve up to a $1.39\\times$ lower $R_{ppl}$ than models quantized using FP4 with only E4M3 scales on LLaMA-3.1-8B. When faults affect 3% of the weights, FR-FP4 achieves a $3.96\\times$ lower $R_{ppl}$ than NVFP4 on LLaMA-3.1-8B.",
+      "summary_cn": "FP4量化在降低大模型内存与能耗的同时，其硬件容错特性尚未被探索。本文对不同FP4量化方案进行系统的比特翻转故障注入实验，刻画权重格式、缩放表示与分组大小对故障敏感性的影响，并据此提出容错FP4格式FR-FP4，依据离群值行结构联合分配缩放精度与分组大小。在LLaMA-3.1-8B上，3%缩放值受故障影响时其R_ppl比仅E4M3缩放的FP4低1.39倍，3%权重受故障影响时比NVFP4低3.96倍，且不损失量化效率。",
+      "pdf_filename": "2612.15379.pdf",
+      "crawled_date": "2026-12-11",
+      "notes": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.15379"
+    },
+    {
+      "arxiv_id": "2612.11878",
+      "title": "PRQ: Vector Quantization with Pseudo-Random Implicit Codebooks",
+      "authors": "Marina Neseem, Ganesh Ajjanagadde, Sweta Priyadarshi, Vikram Suresh, Rangharajan Venkatesan, Ben Keller, Aniket Shivam, Pradeep Ramani, Andrii Skliar, Luke Alonso, Tijmen Blankevoort, Brucek Khailany",
+      "affiliations": "NVIDIA",
+      "published_date": "2026-12-07",
+      "categories": "cs.LG, cs.AI",
+      "abstract": "Large language models are often bottlenecked by memory bandwidth and storage, motivating ultra-low-bit parameter compression. Existing vector quantization (VQ) methods rely on explicit codebooks or complex structured decoding, making high-dimensional VQ costly. We show that increasing vector dimension consistently improves reconstruction quality and prove that random codebooks in $2d$ dimensions outperform any structured codebook in $d$ dimensions at the same bitrate. We introduce PRQ, which represents vectors as compact pseudo-random seeds and decodes them directly into FP4 values through lightweight deterministic generation. PRQ enables large, implicit high-dimensional codebooks without codebook storage, with efficient on-the-fly decoding for FP4 tensor-core inference. Across the Qwen3.8, Gemma-4, DeepSeek-V4, and Nemotron-3.5 families, PRQ achieves competitive accuracy with prior VQ methods on reasoning and agentic benchmarks. With finetuning, 16-dimensional PRQ achieves Pareto-optimal accuracy-compression trade-offs at 1 bit per parameter, extending beyond the commonly assumed 2-bit limit. On DGX Spark, PRQ achieves up to 3.7x GEMM speedup and up to 38% higher end-to-end generation throughput over NVFP4.",
+      "summary_cn": "针对大模型内存带宽与存储瓶颈，本文提出PRQ向量量化方法：将向量表示为紧凑伪随机种子，经线性同余生成器确定性解码直接生成FP4值，无需存储码本即可支持大规模隐式高维码本，并证明2d维随机码本在同码率下优于d维结构化码本。在Qwen3.8、Gemma-4、DeepSeek-V4等模型上，PRQ精度与现有VQ方法相当；微调后16维PRQ在每参数1比特下达到帕累托最优，突破2比特极限；DGX Spark上GEMM最高加速3.7倍，端到端吞吐较NVFP4提升38%。",
+      "pdf_filename": "2612.11878.pdf",
+      "crawled_date": "2026-12-10",
+      "notes": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.11878"
+    },
     {
       "arxiv_id": "2612.10291",
       "title": "AI Token Economics: A Cross-Layer Cost Model for LLM Inference on GPU, Optical, and CXL Memory Infrastructure",
