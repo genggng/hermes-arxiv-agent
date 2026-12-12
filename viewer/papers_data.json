@@ -1,10 +1,38 @@
 {
-  "count": 861,
+  "count": 863,
   "crawled_date_min": "2026-04-15",
-  "crawled_date_max": "2026-12-11",
+  "crawled_date_max": "2026-12-12",
   "published_date_min": "2026-01-16",
   "published_date_max": "2026/06/03",
   "papers": [
+    {
+      "arxiv_id": "2612.16918",
+      "title": "MiDiVLA: Pretraining Vision-Language-Action Models with Multi-Scale Decoupled Latent Actions from Internet Videos",
+      "authors": "Weiyu Zhao, Haozhe Xie, Shuo Yang, Sizhe Zhao, Huan Wang, Shuigen Wang, Qinglin Liu, Chenyang Wang, Shengping Zhang, Xiangyang Ji",
+      "affiliations": "School of Computer Science and Technology, Harbin Institute of Technology; S-Lab, Nanyang Technological University; School of Control Science and Engineering, Shandong University; Raytron Technology Co., Ltd.; Department of Automation, Tsinghua University",
+      "published_date": "2026-12-10",
+      "categories": "cs.CV, cs.RO",
+      "abstract": "Vision-language-action (VLA) models are promising for general-purpose robotic manipulation, but their reliance on large-scale teleoperated trajectories limits scalability. We propose \\textbf{MiDiVLA}, a framework for learning latent actions from unlabeled Internet videos through multi-scale decoupled dynamics modeling. The framework is motivated by two empirical observations: (1) action information is distributed across multiple quantization scales rather than confined to any individual scale, and (2) scale-specific constraints can reshape this distribution, and the coarsest scale is the only placement with no upstream path for action leakage, which yields the clearest localization. MiDiVLA therefore applies a degeneration constraint to concentrate temporally critical dynamics at the coarsest scale, where compression suppresses appearance-specific information while preserving action-relevant transitions. A temporal composition branch further promotes reusable transition dynamics over frame-specific artifacts. The resulting latent actions provide pseudo-labels for VLA pretraining on Internet videos, followed by adaptation with limited robot data. We evaluate MiDiVLA on LARY, SimplerEnv, and four real-world Franka manipulation tasks. MiDiVLA achieves competitive average representation quality on LARY, with particular strength on robot-centric splits. With EgoDex pretraining, it improves average success from 52.1\\% to 64.6\\% in SimplerEnv and from 38.7\\% to 61.7\\% on the Franka tasks.",
+      "summary_cn": "针对视觉语言动作模型依赖大规模遥操作轨迹而难以扩展的问题，提出MiDiVLA框架，从无标注互联网视频中学习潜在动作：利用退化约束将时序关键动态集中到最粗量化尺度，抑制外观信息并保留动作相关转移，辅以时序组合分支促进可复用转移动力学。潜在动作作为伪标签预训练VLA，再以少量机器人数据适配，SimplerEnv成功率由52.1%升至64.6%，Franka真机任务由38.7%升至61.7%。",
+      "pdf_filename": "2612.16918.pdf",
+      "crawled_date": "2026-12-12",
+      "notes": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.16918"
+    },
+    {
+      "arxiv_id": "2612.16026",
+      "title": "Stand Alone, Improve Together: Distributed Error-Aware Collaborative Inference for Edge Large Language Models",
+      "authors": "Feiye Ye, Ningning Ding",
+      "affiliations": "The Hong Kong University of Science and Technology (Guangzhou); State Key Laboratory of Internet of Things for Smart City, University of Macau",
+      "published_date": "2026-12-10",
+      "categories": "cs.LG",
+      "abstract": "Large language models are increasingly expected to run on edge and personal devices, where low-bit quantization enables local inference under constrained resource budgets. However, aggressive quantization degrades accuracy, and recovering this loss often places extra compensation computation back on the same constrained device. Collaborative inference with external devices offers a promising auxiliary path, but existing methods typically split the critical forward path or keep quantization-error recovery on the constrained device. To address such blocking and overhead limitations, we propose Distributed Error-Aware Collaborative Inference (DEAC), a collaborative inference framework that derives asynchronous auxiliary compensation from quantization errors to recover accuracy. The main device runs the quantized model without waiting, while auxiliary devices compute correction signals for later-layer injection. Concretely, DEAC builds first-order MLP corrections from quantization errors, selects layers with large error impact under auxiliary resource budgets, and learns cross-layer mappings that adapt asynchronous corrections to later injection points. Experiments on low-bit quantized language models show that DEAC reduces perplexity by 33.9% on WikiText-2 and 34.6% on C4, and improves average zero-shot accuracy by 6.49% over raw quantized models.",
+      "summary_cn": "面向边缘设备低比特量化大模型的精度损失问题，提出分布式误差感知协同推理框架DEAC：主设备独立运行量化模型无需等待，辅助设备基于量化误差构建一阶MLP补偿，在有限辅助资源下筛选误差影响大的层并学习跨层映射，使异步补偿注入后续层仍有效。实验表明WikiText-2困惑度降低33.9%，C4降低34.6%，零样本平均准确率较原始量化模型提升6.49%。",
+      "pdf_filename": "2612.16026.pdf",
+      "crawled_date": "2026-12-12",
+      "notes": "",
+      "pdf_url": "https://arxiv.org/pdf/2612.16026"
+    },
     {
       "arxiv_id": "2612.15379",
       "title": "FR-FP4: Designing a Fault-Resilient FP4 Quantization for LLMs",
